@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class startPattern26 {
+public class starPattern26 {
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);

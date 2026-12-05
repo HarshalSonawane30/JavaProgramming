@@ -1,0 +1,23 @@
+import java.util.*;
+
+public class numberProgramm12 {
+    public static void main(String []args){
+        Scanner sc=new Scanner (System.in);
+        int num=sc.nextInt();
+        boolean isPerfectSquare=false;
+        for (int i=1;i<num;i++){
+            if(i*i==num){
+                isPerfectSquare=true;
+                System.out.println("Perfect square");
+                break;
+        
+            }
+        }
+         
+        if(!isPerfectSquare){
+            System.out.println("Not perfect square");
+        }
+        }
+
+    }
+

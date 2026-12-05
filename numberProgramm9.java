@@ -2,7 +2,7 @@
 
 
 public class numberProgramm9 {
-    public static void revNum(int n)
+    public static int revNum(int n)
 {
      int rev=0;
 
@@ -12,17 +12,14 @@ public class numberProgramm9 {
             n=n/10;
 
         }
-        System.out.println(rev);
-
+        
+        return rev;
+        
     }
    public static void  main(String []args){
         Scanner sc =new Scanner (System.in);
         int n =sc.nextInt();
-        revNum(n);
-       
-
-      
-    
+        System.out.println(revNum(n));
 }
 
 }

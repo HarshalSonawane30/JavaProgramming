@@ -7,7 +7,7 @@ public class Lcm {
             if (n % i == 0 && m % i == 0) {
                 gcd = i;
             }
-        }
+        } 
         int lcm = (n * m) / gcd;
         return lcm;
     }

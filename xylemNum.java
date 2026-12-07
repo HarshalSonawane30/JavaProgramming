@@ -15,7 +15,7 @@ public class xylemNum{
         }
         else{
             
-             System.out.println("not xylemn num");
+             System.out.println("phloem  num");
         }
     }
     public static void main(String[] args) {

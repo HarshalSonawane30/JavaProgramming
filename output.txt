@@ -1,1 +1,4 @@
-phloem  num
+Factorial :120
+Factorial :24
+Factorial :1
+Strong num

@@ -1,5 +1,4 @@
 import java.util.*;
-
 public class StrongNumber {
     public static void StrongNumber(int m) {
         int sum=0;

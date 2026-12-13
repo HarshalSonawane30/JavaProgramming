@@ -1,5 +1,5 @@
   import java.util.*;
-public class numberProgramm10 {
+public class Palindromenum {
     public static int Palindrome(int n){
      int rev=0;
      int dup =n;
@@ -19,7 +19,7 @@ public class numberProgramm10 {
    public static void  main(String []args){
         Scanner sc =new Scanner (System.in);
         int n =sc.nextInt();
-        System.out.println(Palindrome(n))
+        System.out.println(Palindrome(n));
 }
 
 }

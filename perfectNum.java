@@ -1,6 +1,6 @@
 import java.util.*;
 
-public class numberProgramm11 {
+public class perfectNum {
     
     public static void main(String[]args){
         Scanner sc =new Scanner (System.in);

@@ -1,4 +1,12 @@
+ /*
+                    1
+               3   2   3
+           6   5   4   5   6
+      10   9   8   7   8   9  10
+  15  14  13  12  11  12  13  14  15
 
+ 
+ */
 import java.util.*;
 
 public class charStarPattern {

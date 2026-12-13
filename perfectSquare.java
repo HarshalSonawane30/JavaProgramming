@@ -1,6 +1,17 @@
+/*
+A Perfect Square is a number that can be expressed as the product of an integer multiplied by itself.
+
+Examples:
+- 4 = 2 × 2
+- 9 = 3 × 3
+- 16 = 4 × 4
+- 25 = 5 × 5
+- 36 = 6 × 6
+*/
+
 import java.util.*;
 
-public class numberProgramm12 {
+public class perfectSquare {
     public static void main(String []args){
         Scanner sc=new Scanner (System.in);
         int num=sc.nextInt();

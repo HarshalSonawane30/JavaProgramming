@@ -1,3 +1,13 @@
+/*
+123456
+ 23456
+  3456
+   456
+    56
+     6
+
+*/
+
 import java.util.Scanner;
 public class numPattern9 {
     public static void main(){

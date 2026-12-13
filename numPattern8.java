@@ -1,3 +1,12 @@
+/*
+111111
+ 22222
+  3333
+   444
+    55
+     6
+
+*/
 import java.util.Scanner;
 public class numPattern8 {
     public static void main(){

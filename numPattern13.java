@@ -1,4 +1,13 @@
-  import java.util.Scanner;
+ /*
+ 111111
+22222 
+3333  
+444   
+55    
+6     
+
+ */
+ import java.util.Scanner;
 public class numPattern13{
     public static void main(){
         Scanner sc =new Scanner(System.in);

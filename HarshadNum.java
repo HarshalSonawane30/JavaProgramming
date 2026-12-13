@@ -1,4 +1,11 @@
+/*A Harshad Number is a number that is completely divisible by the sum of its digits.
 
+It is also called a Niven Number.
+
+Formula:
+\[
+n \% \text{Sum of digits} = 0
+\] */
 import java.util.*;
 
 public class HarshadNum {

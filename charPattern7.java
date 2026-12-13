@@ -1,4 +1,8 @@
-
+// A 
+// 2 3 
+// * * * 
+// @ @ @ @ 
+// * * * *
 import java.util.*;
 public class charPattern7 {
     public static void main(String[] args) {

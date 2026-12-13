@@ -1,3 +1,5 @@
+/*A Duck Number is a number that contains at least one 0 (zero), but the number must not start with zero. */
+
 import java.util.*;
 public class DuckNum {
     public static void duckNum(int num) {

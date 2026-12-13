@@ -1,3 +1,9 @@
+
+/*A Sunny Number is a number whose next number is a perfect square.
+
+In simple words:
+
+If n + 1 is a perfect square, then n is called a Sunny Number. */
 import java.util.*;
 
 public class SunnyNum {

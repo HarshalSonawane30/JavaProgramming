@@ -1,3 +1,12 @@
+/*A Strong Number is a number whose sum of the factorials of its digits is equal to the original number.
+
+Example: 145
+
+Digits: 1, 4, 5
+- \(1! = 1\)
+- \(4! = 4 \times 3 \times 2 \times 1 = 24\)
+- \(5! = 5 \times 4 \times 3 \times 2 \times 1 = 120\)
+Sum = 1 + 24 + 120 = 145 */
 import java.util.*;
 public class StrongNumber {
     public static void StrongNumber(int m) {

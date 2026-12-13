@@ -1,4 +1,10 @@
- import java.util.*;
+//  A
+//  A A
+//  A A A
+//  A A A A
+//  A A A A A
+
+import java.util.*;
 
 public class charPattern2 {
     public static void charPattern1(int n){

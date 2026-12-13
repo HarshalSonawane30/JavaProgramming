@@ -1,3 +1,12 @@
+/*
+*****
+**** 
+***  
+**   
+*    
+
+*/
+
 import java.util.Scanner;
 public class starPattern10 {
     public static void main(){

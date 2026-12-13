@@ -1,7 +1,7 @@
   import java.util.*;
 
 
-public class numberProgramm9 {
+public class revNum {
     public static int revNum(int n)
 {
      int rev=0;

@@ -1,3 +1,21 @@
+/*A Neon Number is a number where the sum of the digits of its square is equal to the original number.
+
+Example: 9
+
+Step 1: Calculate square.
+\[
+9 \times 9 = 81
+\]
+
+Step 2: Calculate sum of digits.
+\[
+8+1=9
+\]
+
+Step 3: Compare with original number.
+\[
+9=9
+\] */
 import java.util.Scanner;
 
 public class neon{

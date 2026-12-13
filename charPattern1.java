@@ -1,3 +1,8 @@
+//  A B C D E
+//  A B C D E
+//  A B C D E
+//  A B C D E
+//  A B C D E
 import java.util.*;
 
 public class charPattern1{

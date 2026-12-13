@@ -1,3 +1,11 @@
+/*
+ * 
+ * 
+ * 
+ * 
+ *  *  *  *  * 
+ */
+
 import java.util.*;
 
 public class StarPattern1 {

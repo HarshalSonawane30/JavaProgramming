@@ -10,7 +10,7 @@
  import java.util.*;
 
 
-public class numPattern15 {
+public class StarPatter {
         public static void main(){
         Scanner sc =new Scanner(System.in);
         int n=sc.nextInt();

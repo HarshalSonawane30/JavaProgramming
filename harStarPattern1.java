@@ -1,4 +1,11 @@
+/*
+    *     
+  * @*   
+* @ # @* 
+  * @*   
+    *     
 
+*/
 import java.util.Scanner;
 
 public class harStarPattern1 {

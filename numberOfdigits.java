@@ -1,22 +1,20 @@
-  import java.util.*;
+/*Calculate the number of digits  */
+import java.util.*;
 
 
-public class numberProgramm2 {
+public class numberOfdigits {
     public static void  main(String []args){
         Scanner sc =new Scanner (System.in);
         int n =sc.nextInt();
-        int sum=0;
+        int count=0;
 
 
         while (n>0){
-           int digit=n%10;
-            sum=digit+sum;
+            count ++;
             n=n/10;
-
         }
-        System.out.println(sum);
+        System.out.println(count);
 
     }
     
 }
-

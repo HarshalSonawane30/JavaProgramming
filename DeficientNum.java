@@ -1,7 +1,9 @@
+/*A number is called a Deficient Number when the sum of all its proper divisors is less than the original number.
 
+Proper divisors are numbers that divide the given number completely, excluding the number itself. */
 import java.util.*;
 
-public class numberProgram13 {
+public class DeficientNum {
 
     public static boolean getNumber(int n) {
         int sum = 0;

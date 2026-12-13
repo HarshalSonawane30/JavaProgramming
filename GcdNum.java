@@ -1,3 +1,7 @@
+/*GCD (Greatest Common Divisor) is the largest number that divides two or more numbers completely without leaving a remainder.
+
+It is also called HCF (Highest Common Factor). */
+
 import java.util.*;
 public class GcdNum {
     public static int getGcd(int n ,int m ) {

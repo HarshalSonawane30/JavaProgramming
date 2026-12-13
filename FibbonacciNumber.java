@@ -1,3 +1,11 @@
+/*A Fibonacci Series is a sequence of numbers in which each next number is the sum of the previous two numbers.
+
+Formula:
+\[
+F(n) = F(n-1) + F(n-2)
+\]
+ */
+
 import  java.util.*;
 
 

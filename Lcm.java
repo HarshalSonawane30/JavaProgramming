@@ -1,3 +1,5 @@
+/*LCM is the smallest positive number that is exactly divisible by two or more given numbers. */
+
 import java.util.*;
 public class Lcm {
     public static int getLcm(int n, int m) {

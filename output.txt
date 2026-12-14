@@ -1,1 +1,1 @@
-Perfect number 6
+5

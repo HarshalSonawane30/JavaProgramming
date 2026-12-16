@@ -18,14 +18,9 @@ public class numPattern16 {
 
             int num = n;
 
-            for (int j = 1; j <= n; j++) {
+            for (int j = n; j >=i; j--) {
 
-                if (i + j <= n + 1) {
-                    System.out.print(num);
-                    num--;
-                } else {
-                    System.out.print(" ");
-                }
+                System.out.print(j);
             }
 
             System.out.println();

@@ -3,9 +3,7 @@ import java.util.*;
 
 public class zigZag {
     public static void main(String[] args) {
-
         Scanner sc = new Scanner(System.in);
-
         int m = sc.nextInt();
         int[] a = new int[m];
 
@@ -23,7 +21,14 @@ public class zigZag {
         int[] res = new int[m + n];
         int index = 0;
 
-        int c = Math.max(m, n);
+        int c;
+        
+        if(a.length>b.length){
+            c=a.length;
+        }
+        else{
+            c=b.length;
+        }
 
         for (int i = 0; i < c; i++) {
 
@@ -35,11 +40,8 @@ public class zigZag {
                 res[index++] = b[i];
             }
         }
+        System.out.println(Arrays.toString(res));
 
-        for (int i = 0; i < res.length; i++) {
-            System.out.print(res[i] + " ");
-        }
-
-        sc.close();
+    
     }
 }

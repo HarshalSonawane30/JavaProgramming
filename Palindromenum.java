@@ -9,7 +9,7 @@ public class Palindromenum {
             n=n/10;
         }
         if(rev==dup){
-            System.out.println("Palindrome"+dup);
+            System.out.println("Palindrome "+dup);
         }
         else{
             System.out.println("Not palindrome");
